@@ -1,36 +1,21 @@
----
-layout: default
-wide: true
----
-{% if site.season_greeting %}
-<div class="greeting">
-  <span class="zh">🎄 圣诞平安！谢谢你来看望我们。愿那照亮世人的真光，也照亮你和你的家。</span>
-  <span class="en">🎄 Merry Christmas! Thank you for stopping by. May the true Light that came into the world shine on you and your home.</span>
-</div>
-{% endif %}
-
-<section class="welcome">
-  <div class="welcome-text">
-    <h2><span class="zh">平安，欢迎来到真光小栈</span><span class="en">Welcome, friend</span></h2>
-    <p class="zh">我们是浩正（Joseph）一家。2026 年，蒙神呼召，我们搬到密歇根州大溪城，我将在清教徒改革宗神学院（PRTS）全时间攻读道学硕士，预备将来服事教会。这里记录我们信仰旅途上的近况、代祷事项和灵修心得。谢谢你与我们在主内同行！</p>
-    <p class="en">We’re Joseph and family. In 2026, following God’s call, we moved to Grand Rapids, Michigan, where I’m studying full-time for the Master of Divinity at Puritan Reformed Theological Seminary (PRTS) to prepare for pastoral ministry. Here we share news, prayer requests and devotional notes from our journey of faith. Thank you for walking with us in the Lord!</p>
-    <p class="calling-link"><a href="{{ '/calling/' | relative_url }}"><span class="zh">读我们的蒙召之路：从普渡到大溪城 →</span><span class="en">Read our story of calling, from Purdue to Grand Rapids →</span></a></p>
-  </div>
-  <div class="welcome-sub">
-    <p class="welcome-sub-title"><span class="zh">订阅代祷信</span><span class="en">Get our prayer letters</span></p>
-    {% include subscribe-form.html %}
-    <p class="tg"><a href="https://t.me/truelightmoments"><span class="zh">或关注 Telegram 频道 →</span><span class="en">Or follow on Telegram →</span></a></p>
-    <p class="tg"><a href="{{ '/contact/' | relative_url }}"><span class="zh">有代祷事项？给我们留言 →</span><span class="en">A prayer request? Send us a message →</span></a></p>
-  </div>
-</section>
-
-<div class="cards">
-  {% assign home_posts = site.posts | where_exp: "p", "p.home_hide != true" | where_exp: "p", "p.home_pin != true" %}
-  {% for post in home_posts limit: 11 %}{% include post-card.html post=post %}{% endfor %}
-  {% assign pinned = site.posts | where: "home_pin", true %}
-  {% for post in pinned %}{% include post-card.html post=post %}{% endfor %}
-</div>
-
-<p class="more-link">
-  <a href="{{ '/archive/' | relative_url }}"><span class="zh">查看全部文章 →</span><span class="en">See all posts →</span></a>
-</p>
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>真光小栈已更名为天路小栈 · Pilgrim Moments</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://pilgrimmoments.github.io/">
+<script>
+  // 保留原来的路径：truelightmoments.github.io/xxx → pilgrimmoments.github.io/xxx
+  location.replace('https://pilgrimmoments.github.io' + location.pathname + location.search + location.hash);
+</script>
+<noscript><meta http-equiv="refresh" content="0; url=https://pilgrimmoments.github.io/"></noscript>
+<style>body{font-family:-apple-system,"PingFang SC",sans-serif;text-align:center;padding:80px 20px;color:#444;line-height:1.8}a{color:#0f9e84}</style>
+</head>
+<body>
+<p>“真光小栈”已更名为“天路小栈”，正在为你跳转……</p>
+<p>True Light Moments is now Pilgrim Moments. Redirecting…</p>
+<p><a href="https://pilgrimmoments.github.io/">pilgrimmoments.github.io →</a></p>
+</body>
+</html>
